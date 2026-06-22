@@ -1,1 +1,3 @@
-hello file one
+#!/bin/bash
+
+echo "Adding files..."
